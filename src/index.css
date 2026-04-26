@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-brand-primary: #1e1b4b; /* indigo-950 */
+  --color-brand-accent: #4f46e5;  /* indigo-600 */
+}
+
+@layer base {
+  body {
+    @apply bg-slate-100 text-slate-800 font-sans;
+  }
+}
+
+.bento-card {
+  @apply bg-white rounded-2xl border border-slate-200 shadow-sm p-6 overflow-hidden;
+}
+
+.input-field {
+  @apply w-full bg-slate-50 border border-slate-200 rounded-lg p-2.5 outline-none focus:border-brand-accent transition-all duration-200 text-sm;
+}
+
+.label-text {
+  @apply text-xs font-bold text-slate-500 uppercase tracking-tight mb-1 block;
+}
